@@ -1,0 +1,2 @@
+/*timeStamp : Monday, January 17th 2022, 11:26:43 pm -05:00 EST*/
+SystemJS.config({baseURL:msApp.commonWebResourcePath,warnings:!0,paths:{"templates:":"js/templates/","modules:":"js/modules/","carousels:":"js/modules/carousels/","products:":"js/modules/products/","common:":"js/modules/common/","vendor:":"js/vendor/"},map:{jquery:"vendor:jquery.min.js",hbs:"vendor:handlebars.runtime.min.js",hbsHelpers:"vendor:hbsHelpers.js",lodash:"vendor:lodash.min.js"}});

@@ -1,0 +1,2 @@
+/*timeStamp : Monday, January 17th 2022, 11:26:43 pm -05:00 EST*/
+jQuery(document).ready(function($){$(".sliderTextBanner").slick({dots:!1,infinite:!0,speed:500,slidesToShow:1,slidesToScroll:1,autoplay:!0,autoplaySpeed:2e3,arrows:!0})});
